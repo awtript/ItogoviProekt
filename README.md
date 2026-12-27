@@ -36,6 +36,12 @@ APK появится в `app/build/outputs/apk/debug/app-debug.apk`.
   многоточием. Галочка и «Удалить» при этом видны.
 - Показывает счётчик «Дел в списке: N».
 
+## Демонстрация
+`https://disk.yandex.ru/d/1m8J1OH0gFGKbw`
+Прикрепляю ссылку на файл, так как Github не загружает файлы больше 10мб
+
+
+
 ## Файлы
 
 - `app/src/main/java/com/example/moidela/MainActivity.kt` — весь экран и логика;
